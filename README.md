@@ -76,7 +76,7 @@ A powerful, enterprise-ready chatbot API that enables intelligent conversations 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/multilingual-chatbot-api.git
+git clone https://github.com/raahulramakrishnan09/MultiRAG-Chat.git
 cd multilingual-chatbot-api
 ```
 
