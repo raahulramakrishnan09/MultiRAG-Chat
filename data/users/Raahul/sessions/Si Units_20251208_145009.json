@@ -1,0 +1,45 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain about SI Units.",
+      "timestamp": "2025-12-08T14:50:09.717172",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "es"
+    },
+    {
+      "role": "assistant",
+      "content": "El Sistema Internacional de Unidades, tambi\u00e9n conocido como unidades del SI, es un conjunto de unidades de medida est\u00e1ndar adoptadas por los pa\u00edses. Este sistema fue adoptado para evitar la confusi\u00f3n que surge cuando las personas viajan de un lugar a otro y se encuentran con diferentes sistemas de medici\u00f3n. La unidad SI de longitud es el medidor, con el s\u00edmbolo \"m\". Un metro se divide en 100 divisiones iguales, cada una llamada un cent\u00edmetro (cm). Adem\u00e1s, 1 kil\u00f3metro es igual a 1000 metros, 1 metro es igual a 100 cent\u00edmetros y 1 cent\u00edmetro es igual a 10 mil\u00edmetros.",
+      "timestamp": "2025-12-08T14:50:57.880982",
+      "language": "es",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "es",
+        "session_language": "es",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 48.16381,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T14:50:09.543992",
+  "title": "Si Units",
+  "username": "Raahul",
+  "session_language": "es",
+  "language_history": [
+    {
+      "from_language": "en",
+      "to_language": "es",
+      "reason": "initial_detection",
+      "timestamp": "2025-12-08T14:50:09.543992"
+    }
+  ],
+  "updated_at": "2025-12-08T14:50:57.883997"
+}

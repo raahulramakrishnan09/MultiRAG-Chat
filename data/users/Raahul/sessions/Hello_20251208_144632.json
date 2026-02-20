@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello",
+      "timestamp": "2025-12-08T14:46:32.519518",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! I'm ready to support you with your queries. How may I assist you today? I can help you explore the uploaded documents in your preferred language.",
+      "timestamp": "2025-12-08T14:46:33.264256",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 0,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 0.743754,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T14:46:32.482068",
+  "title": "Hello",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-12-08T14:46:33.265256"
+}

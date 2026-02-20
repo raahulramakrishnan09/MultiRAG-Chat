@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain about SI units.",
+      "timestamp": "2025-12-08T14:48:18.554295",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "The International System of Units (SI units) has been adopted by countries as standard units of measurement. This system was established when different countries came together to adopt a set of standard units to avoid confusion caused by various systems of units used in different parts of the world. The SI unit of length is the metre, with the symbol 'm'. One metre is divided into 100 equal divisions, each called a centimetre (cm). Additionally, 1 km = 1000 m, 1 m = 100 cm, and 1 cm = 10 mm. SI units provide a uniform and standardized way of measurement across different countries and contexts.",
+      "timestamp": "2025-12-08T14:48:20.124530",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 1.570235,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T14:48:18.516678",
+  "title": "Si Units",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-12-08T14:48:20.127521"
+}

@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Name all the family members of Shakespeare.",
+      "timestamp": "2025-11-10T22:28:09.722082",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "Shakespeare's family members mentioned in the context are:\n\n1. Anne Hathaway (wife)\n2. Susanna (daughter)\n3. Hamnet (son)\n4. Judith (daughter)\n5. Mary Arden (mother)\n6. John Shakespeare (father)",
+      "timestamp": "2025-11-10T22:28:10.813705",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": false,
+        "processing_time": 1.091623,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-11-10T22:28:09.660038",
+  "title": "Name All The Family Members Of",
+  "username": "Naveen",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-11-10T22:28:10.815706"
+}

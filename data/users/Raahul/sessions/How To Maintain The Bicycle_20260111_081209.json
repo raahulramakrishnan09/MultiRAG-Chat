@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "How to maintain the bicycle",
+      "timestamp": "2026-01-11T08:12:09.194539",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "To maintain a bicycle, several steps can be taken: \n1. Maintain tires at the correct air pressure.\n2. Replace worn tires.\n3. Locate tire leaks by filling the inner tube with air, then placing it in water and looking for where air bubbles appear.\n4. Ensure wheels spin evenly and do not rub the forks or frame.\n5. Adjust spoke tension evenly to prevent wheel wobbling, which is best done by a professional at a bike shop.\n6. Replace broken spokes, also best done by a professional.\n7. Keep the chain clean and lightly lubricated.\n8. Keep handlebars tight.\n9. Cement or glue loose handle grips to handlebars.\n10. Ensure the seat bolt and clamp are kept tight, and the seat should not move when twisted.\n11. Replace cracked reflectors and worn-out batteries and lamp bulbs.\n12. Wipe down all surfaces with a damp cloth, then wipe dry.\n13. Prevent rusting by storing the bike indoors.",
+      "timestamp": "2026-01-11T08:12:11.393758",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": false,
+        "processing_time": 2.199219,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2026-01-11T08:12:09.157532",
+  "title": "How To Maintain The Bicycle",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2026-01-11T08:12:11.395831"
+}

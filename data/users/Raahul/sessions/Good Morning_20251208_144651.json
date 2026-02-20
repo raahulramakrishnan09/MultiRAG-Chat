@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Good morning",
+      "timestamp": "2025-12-08T14:46:51.680125",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "Hey! I'm ready to help you explore. What are you looking for? I can help you explore the uploaded documents in your preferred language.",
+      "timestamp": "2025-12-08T14:46:51.746663",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 0,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 0.066538,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T14:46:51.636883",
+  "title": "Good Morning",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-12-08T14:46:51.748662"
+}

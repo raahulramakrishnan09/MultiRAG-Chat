@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain about the types of motion.",
+      "timestamp": "2025-12-08T15:44:57.733231",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "There are three types of motion mentioned in the context: linear motion, circular motion, and oscillatory motion. \n\nLinear motion occurs when an object moves along a straight line. Examples of linear motion are not explicitly listed in the context, but it is mentioned that objects moving along a straight line exhibit linear motion.\n\nCircular motion occurs when an object moves along a circular path. An example of circular motion is the motion of a merry-go-round or an eraser tied to a thread and whirled around.\n\nOscillatory motion is exhibited when an object repeats its path after a fixed interval of time. Examples of oscillatory motion include a swing moving to and fro and a thin metal strip moving up and down when its free end is pressed and released. \n\nThe context also mentions that if an object repeats its path after a fixed interval of time, its motion is said to be periodic, and circular motion can be periodic as the object moves along the circular path again and again.",
+      "timestamp": "2025-12-08T15:44:59.079347",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 1.346116,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T15:44:57.698978",
+  "title": "The Types Of Motion",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-12-08T15:49:25.535124"
+}

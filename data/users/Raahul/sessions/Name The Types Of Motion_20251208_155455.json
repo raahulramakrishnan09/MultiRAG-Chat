@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Name the types of motion.",
+      "timestamp": "2025-12-08T15:54:55.829942",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "The types of motion mentioned in the context are:\n\n1. Linear motion: When an object moves along a straight line.\n2. Circular motion: When an object moves along a circular path.\n3. Oscillatory motion: When an object moves back and forth, such as a swing moving to and fro, or a thin metal strip moving up and down after being pressed and released.",
+      "timestamp": "2025-12-08T15:54:56.509770",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 0.679828,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-12-08T15:54:55.793646",
+  "title": "Name The Types Of Motion",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-12-08T15:54:56.512771"
+}

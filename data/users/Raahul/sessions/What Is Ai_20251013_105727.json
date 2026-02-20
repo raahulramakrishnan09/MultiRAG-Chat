@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is ai",
+      "timestamp": "2025-10-13T10:57:27.244639",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find relevant information for 'What is Artificial Intelligence?' in the uploaded documents. Feel free to rephrase your question or try asking about a different topic that might be covered in the documents.",
+      "timestamp": "2025-10-13T10:57:28.063118",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 0.818479,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-10-13T10:57:27.224640",
+  "title": "What Is Ai",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-10-13T10:57:28.064110"
+}

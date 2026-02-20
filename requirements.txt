@@ -1,0 +1,124 @@
+# Multilingual Chatbot API Requirements - Groq with HuggingFace Embeddings
+# Updated for Groq LLM and HuggingFace embeddings instead of Google AI
+
+# Environment and Configuration Management
+python-dotenv>=1.0.0,<2.0.0
+
+# Flask Web Framework and Extensions - Stable versions
+Flask>=3.0.0,<4.0.0
+Flask-CORS>=4.0.0,<5.0.0
+Werkzeug>=3.0.0,<4.0.0
+gunicorn
+# JWT Authentication and Security - Pinned stable versions
+PyJWT>=2.8.0,<3.0.0
+cryptography>=41.0.0,<42.0.0
+
+# LangChain 1.0 Compatible Dependencies
+# Core LangChain packages with 1.0-ready versions
+langchain>=0.2.0,<0.3.0
+langchain-community>=0.2.0,<0.3.0
+langchain-core>=0.2.0,<0.3.0
+
+# Groq integration for LLM
+langchain-groq>=0.1.0,<0.2.0
+
+# Vector Database - New separate package for LangChain 1.0
+langchain-chroma>=0.1.0,<0.2.0
+
+# ChromaDB - Pinned compatible version
+chromadb>=0.4.15,<0.5.0
+
+# HuggingFace Embeddings and Models
+sentence-transformers>=2.2.0,<3.0.0
+transformers>=4.35.0,<4.41.0
+tokenizers>=0.19.0,<0.20.0
+torch>=2.1.0,<2.4.0
+
+# Translation Models and Dependencies - NLLB200 Only
+sentencepiece>=0.1.99,<0.3.0
+
+# Hugging Face Hub for model downloads
+huggingface_hub>=0.16.0,<0.25.0
+safetensors>=0.3.0,<0.5.0
+
+# NLTK for text processing
+nltk>=3.8.0,<3.9.0
+
+# Language detection
+langdetect>=1.0.9,<1.1.0
+
+# Accelerate for model optimization
+accelerate>=0.20.0,<0.35.0
+
+# Document Processing
+PyPDF2>=3.0.0,<4.0.0
+pypdf>=3.0.0,<5.0.0
+
+# Data Processing and Utilities
+numpy>=1.24.0,<1.27.0
+pandas>=2.0.0,<2.3.0
+
+# HTTP Requests and Configuration
+requests>=2.28.0,<3.0.0
+toml>=0.10.0,<1.0.0
+pyyaml>=6.0.0,<7.0.0
+
+# JSON Processing and Validation
+jsonschema>=4.17.0,<5.0.0
+
+# Text Processing and Tokenization
+regex>=2023.0.0,<2025.0.0
+
+# Performance and Caching
+diskcache>=5.6.0,<6.0.0
+
+# Development and Debugging Tools
+colorama>=0.4.6,<1.0.0
+tqdm>=4.65.0,<5.0.0
+
+# Async Processing Support
+asyncio-throttle>=1.0.0,<2.0.0
+
+# Additional typing support
+typing-extensions>=4.5.0,<5.0.0
+
+# Memory and System Monitoring
+psutil>=5.9.0,<6.0.0
+
+# Packaging utilities
+packaging>=23.0,<25.0
+
+# REMOVED DEPENDENCIES (Google AI specific):
+# - google-generativeai (replaced with langchain-groq)
+# - langchain-google-genai (replaced with langchain-groq)
+
+# ARCHITECTURE SUMMARY:
+# - LLM: Groq LLaMA-3.3-70B (fast inference)
+# - Embeddings: HuggingFace sentence-transformers
+# - Translation: NLLB-200 (simplified single model)
+# - Vector DB: ChromaDB with langchain-chroma
+# - Configuration: .env with python-dotenv
+
+# MEMORY REQUIREMENTS:
+# Base system: 2GB RAM
+# With NLLB-200: 4GB RAM recommended
+# With HuggingFace embeddings: Additional 1GB
+# Total recommended: 5GB+ RAM for optimal performance
+
+# DISK SPACE REQUIREMENTS:
+# Base installation: 1GB
+# HuggingFace models: 2GB
+# NLLB-200 model: 2GB
+# Total: ~5GB
+
+# GROQ SETUP NOTES:
+# 1. Fast LLM inference via Groq API
+# 2. No local GPU required for LLM
+# 3. HuggingFace embeddings can run on CPU
+# 4. Requires GROQ_API_KEY in .env file
+# 5. Much faster response times than local models
+
+# ENVIRONMENT VARIABLES REQUIRED:
+# GROQ_API_KEY=your_groq_api_key_here
+# EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+# LLM_MODEL=llama-3.3-70b-versatile

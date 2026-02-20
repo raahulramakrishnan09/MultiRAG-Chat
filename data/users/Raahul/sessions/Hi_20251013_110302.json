@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi",
+      "timestamp": "2025-10-13T11:03:02.441277",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "Hey! I'm ready to help you explore. What are you looking for? I can help you explore the uploaded documents in your preferred language. I use NLLB-200 for multilingual translation support with Groq for AI responses.",
+      "timestamp": "2025-10-13T11:03:02.522282",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 0,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 0.080002,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-10-13T11:03:02.421280",
+  "title": "Hi",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-10-13T11:03:02.523280"
+}

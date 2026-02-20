@@ -1,0 +1,38 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "hii this yatheesh",
+      "timestamp": "2025-10-13T10:56:37.158690",
+      "language": "en",
+      "is_language_switch": false,
+      "preferred_response_language": "en"
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find relevant information for 'Introduction from Yatheesh.' in the uploaded documents. Feel free to rephrase your question or try asking about a different topic that might be covered in the documents.",
+      "timestamp": "2025-10-13T10:56:39.139276",
+      "language": "en",
+      "input_language": "en",
+      "source_documents_count": 4,
+      "processing_metadata": {
+        "input_language": "en",
+        "response_language": "en",
+        "session_language": "en",
+        "language_switched": false,
+        "is_new_session": true,
+        "auto_detect_enabled": true,
+        "user_specified_preference": true,
+        "processing_time": 1.979584,
+        "model_used": "multilingual_enhanced",
+        "fallback_used": false
+      }
+    }
+  ],
+  "created_at": "2025-10-13T10:56:37.138691",
+  "title": "Hii This Yatheesh",
+  "username": "Raahul",
+  "session_language": "en",
+  "language_history": [],
+  "updated_at": "2025-10-13T10:56:39.140274"
+}
